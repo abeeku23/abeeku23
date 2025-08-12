@@ -6,12 +6,13 @@
 
 - 🔭 I’m currently working as a Full Stack Engineer [Angular + Node/ Express]
 - 🌱 I’m currently learning everything 🤣 (trying to!)
-- 🥅 2021-2022 Goals: 
+- 🥅 Goals: 
     - Contribute more to open Source projects
     - Practice more algorithmic problems
     - Learn React
     - Grad school?
     - Becoming a stronger technical writer
+    - Strong interest in patent law
 - ⚡ Fun fact: I box! 
 
 
