@@ -1,7 +1,5 @@
 ### Hi there, I'm Nana 👋
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/typical_nana?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/intent/follow?original_referer=https%3A%2F%2Fgithub.com%2Ftypical_nana&screen_name=typical_nana)
-
 ## I'm a Developer and Aspiring 30+ Athlete!
 
 - 🔭 I’m currently working as a Full Stack Engineer [Angular + Node/ Express]
