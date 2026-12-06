@@ -1,7 +1,7 @@
 # Nana Thompson
 
 **Full-Stack Software Engineer | M.S. Computer Science & Artificial Intelligence Student (Boston University)**  
-Dallas, TX · [LinkedIn](https://linkedin.com/in/nanathompson) · [Resume](./RESUME.md)
+Dallas, TX · [LinkedIn](https://linkedin.com/in/nanathompson)
 
 ---
 
