@@ -22,7 +22,6 @@ This GitHub profile serves as the foundation of my technical portfolio: a curate
 | [**prompt-engineering-showcase**](https://github.com/abeeku23/prompt-engineering-showcase) | AI / LLM Engineering (Node.js & Python) | Ten self-contained Claude API implementations covering structured extraction, prompt chaining, domain-specific pipelines, Jest testing, and an agentic tool-use loop. |
 | [**bu-bootcamp**](https://github.com/abeeku23/bu-bootcamp) | CS Foundations (Java) | Coursework from the Boston University Online AI Programs CS Foundations Bootcamp covering programming fundamentals, object-oriented design, and data structures. |
 | [**technical-writing**](https://github.com/abeeku23/technical-writing) | Technical Communication | Documentation samples including feature specifications, engineering workflow templates, component guides, and infrastructure tutorials. |
-| [**Resume**](./RESUME.md) | Qualifications & Experience | Public-safe overview of my 12+ years in production software engineering, graduate education, technical skills, and certifications. |
 
 ---
 
